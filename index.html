@@ -8,12 +8,12 @@
   <meta name="description" content="DemoRent — демонстрация современного сайта аренды спецтехники. Слайдер, анимации, плавная прокрутка и адаптивный дизайн.">
   <meta name="robots" content="noindex, nofollow">
 
-  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/3208/3208734.png" type="image/png">
+  <link rel="icon" href="images/excavator-card.webp" type="image/webp">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <div class="demo-banner">🚧 Это демонстрационный проект. Сайт создан в учебных целях. 🚧</div>
+  <div class="demo-banner">🚧 Это демонстрационный проект. Сайт создан в учебных целях. Изображения техники сгенерированы ИИ. 🚧</div>
 
   <!-- Шапка -->
   <header>
@@ -36,75 +36,76 @@
   <section class="hero-slider" id="home">
     <ul class="cb-slideshow">
       <li>
-        <span style="background-image:url('images/excavator-slide.jpg')"></span>
+        <span style="background-image:url('images/excavator-slide.webp')"></span>
         <div class="slide-content">
           <h3>Экскаватор - погрузчик</h3>
           <p>Земляные работы любой сложности</p>
         </div>
       </li>
       <li>
-        <span style="background-image:url('images/bulldozer-slide.jpg')"></span>
+        <span style="background-image:url('images/bulldozer-slide.webp')"></span>
         <div class="slide-content">
           <h3>Бульдозеры</h3>
           <p>Планировка территории и перемещение грунта</p>
         </div>
       </li>
       <li>
-        <span style="background-image:url('images/crane-slide.jpg')"></span>
+        <span style="background-image:url('images/crane-slide.webp')"></span>
         <div class="slide-content">
           <h3>Автокраны</h3>
           <p>Грузоподъемность от 16 до 100 тонн</p>
         </div>
       </li>
       <li>
-        <span style="background-image:url('images/dumptruck-slide.jpg')"></span>
+        <span style="background-image:url('images/dumptruck-slide.webp')"></span>
         <div class="slide-content">
           <h3>Самосвалы</h3>
           <p>Перевозка сыпучих материалов и грунта</p>
         </div>
       </li>
       <li>
-        <span style="background-image:url('images/loader-slide.jpg')"></span>
+        <span style="background-image:url('images/loader-slide.webp')"></span>
         <div class="slide-content">
           <h3>Погрузчики</h3>
           <p>Любые погрузочно-разгрузочные работы</p>
         </div>
       </li>
     </ul>
+    <button class="slider-toggle" type="button" aria-pressed="false" aria-label="Приостановить слайдер">Пауза</button>
   </section>
 
   <!-- Основное содержимое -->
   <main class="container">
     <section id="about">
       <h2>О компании</h2>
-      <p>DemoRent предлагает услуги аренды специализированной техники для строительных, дорожных и других видов работ. Техника регулярно обслуживается и всегда готова к работе.</p>
+      <p>Пример сайта компании по аренде спецтехники для строительных, дорожных и других видов работ. Изображения, характеристики и цены приведены для демонстрации интерфейса.</p>
     </section>
 
     <section id="technics">
       <h2>Наша техника</h2>
       <div class="technics-grid">
         <div class="technic-item">
-          <img src="images/excavator-card.jpg" alt="Экскаватор" loading="lazy">
+          <img src="images/excavator-card.webp" alt="Экскаватор" loading="lazy">
           <h3>Экскаваторы</h3>
           <p>От 1500 ₽/час</p>
         </div>
         <div class="technic-item">
-          <img src="images/bulldozer-card.jpg" alt="Бульдозер" loading="lazy">
+          <img src="images/bulldozer-card.webp" alt="Бульдозер" loading="lazy">
           <h3>Бульдозеры</h3>
           <p>От 2000 ₽/час</p>
         </div>
         <div class="technic-item">
-          <img src="images/crane-card.jpg" alt="Автокран" loading="lazy">
+          <img src="images/crane-card.webp" alt="Автокран" loading="lazy">
           <h3>Автокраны</h3>
           <p>От 2500 ₽/час</p>
         </div>
         <div class="technic-item">
-          <img src="images/dumptruck-card.jpg" alt="Самосвал" loading="lazy">
+          <img src="images/dumptruck-card.webp" alt="Самосвал" loading="lazy">
           <h3>Самосвалы</h3>
           <p>От 1800 ₽/час</p>
         </div>
         <div class="technic-item">
-          <img src="images/loader-card.jpg" alt="Погрузчик" loading="lazy">
+          <img src="images/loader-card.webp" alt="Погрузчик" loading="lazy">
           <h3>Погрузчики</h3>
           <p>От 1700 ₽/час</p>
         </div>
@@ -133,7 +134,7 @@
   </footer>
 
   <!-- Кнопка наверх -->
-  <button id="toTop" title="Наверх">↑</button>
+  <button id="toTop" type="button" title="Наверх" aria-label="Наверх">↑</button>
 
   <script src="script.js"></script>
 </body>
